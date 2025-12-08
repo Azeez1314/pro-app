@@ -12,8 +12,8 @@ export default function Navigation() {
           href="/"
           className="text-xl font-bold tracking-tight text-gray-900 dark:text-white"
         >
-          <span className="hidden md:inline">Mode</span>
-          <span className="md:hidden">M</span>
+          <span className="hidden md:inline">Insight</span>
+          <span className="md:hidden">I</span>
         </Link>
       </div>
 
