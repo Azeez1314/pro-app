@@ -9,7 +9,7 @@ const inter = Inter({
 })
 
 export const metadata: Metadata = {
-  title: 'Insight',
+  title: 'Insight App',
   description: 'A modern journal tracking application built with Next.js 15',
 }
 
